@@ -1,4 +1,5 @@
-# ALiTA AI - v0.2 (Android)
+# ALiTA AI - v0.3 (Android)
+Logo: new ALiTA Battle Angel badge used as app icon and splash.
 
 ## Settings (11 buttons)
 1. Permissions: all runtime and system permissions with On/Off status.
@@ -15,6 +16,9 @@
 
 ## Living voice
 Avatar breathes, glows and floats on the home screen. Gemini Live persona speaks in a warm, natural, human tone.
+
+## Future: WhatsApp voice
+See docs/WHATSAPP_VOICE_PLAN.md. Voice messages and calls via WhatsApp are planned in phases and are not built yet.
 
 ## Not yet built (next build)
 - WhatsApp auto-reply engine (NotificationListenerService + reply), ElevenLabs audio playback, live screen share, Termux command agent, full Accessibility automation.
